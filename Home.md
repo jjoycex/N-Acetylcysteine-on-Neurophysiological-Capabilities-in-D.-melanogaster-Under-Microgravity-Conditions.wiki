@@ -1,3 +1,4 @@
-Welcome to the N-Acetylcysteine-on-Neurophysiological-Capabilities-in-D.-melanogaster-Under-Microgravity-Conditions wiki!
-[Research Plan.pdf](https://github.com/user-attachments/files/18311029/Research.Plan.pdf)
-[Project Presentation 2024-25 - Kaitlin and Joyce.pdf](https://github.com/user-attachments/files/18311030/Project.Presentation.2024-25.-.Kaitlin.and.Joyce.pdf)
+Microgravity can negatively affect neurophysiological capabilities in humans by causing fluid shifts, disrupted sensory processing, and long-term complications like decreased bone density and cardiovascular issues. This study uses Drosophila as a model organism due to their similarities to the human nervous system and their frequent use in microgravity research. To counteract the effects of microgravity, Drosophila will be treated with N-acetylcysteine (NAC), an antioxidant that protects against nerve damage and oxidative stress. A 3D-printed random position device (RPD) will simulate microgravity, with some flies placed under these conditions and others serving as controls. Motor functions like climbing and phototaxis, along with brain dissection to assess neurodegeneration, will reveal how microgravity impacts the nervous system and the potential protective effects of NAC.
+
+Link to research plan: [Research Plan.pdf](https://github.com/user-attachments/files/18311029/Research.Plan.pdf)
+Link to research slideshow: [Project Presentation 2024-25 - Kaitlin and Joyce.pdf](https://github.com/user-attachments/files/18311030/Project.Presentation.2024-25.-.Kaitlin.and.Joyce.pdf)
